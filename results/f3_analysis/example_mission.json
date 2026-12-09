@@ -1,0 +1,22 @@
+{
+ "mission_index": 335,
+ "mission_min": 64.9,
+ "n_stops": 2,
+ "charge_min": 39.7,
+ "unlimited_min": 20.9,
+ "hospital": "H3",
+ "unlimited_hospital": "H3",
+ "stops": [
+  {
+   "node": "S54",
+   "soc_in_pct": 21.1,
+   "soc_out_pct": 75.5
+  },
+  {
+   "node": "S146",
+   "soc_in_pct": 20.0,
+   "soc_out_pct": 55.5
+  }
+ ],
+ "cell_median_min": 64.9
+}

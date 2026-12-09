@@ -1,0 +1,6 @@
+city,official_municipal,official_date,official_source,ghs_municipal,ghs_vs_official_pct,census_grid_area,ghs_area,r_1km,tv_1km,match_m_ghs_census,match_m_census_census,match_m_ghs_ghs
+ghent,263687,1 Jan 2020,"Eurostat urb_cpop1, BE003C (Statbel)",254068,-3.6,262699,244460,0.9,0.193,735,327,304
+amsterdam,872757,1 Jan 2020,"CBS StatLine 37230ned, GM0363",843060,-3.4,869756,843060,0.892,0.219,1021,290,316
+barcelona,1664182,1 Jan 2020,"INE, Padron municipal, table 2861, 08019",1838377,10.5,1609742,1838377,0.933,0.173,776,203,294
+berlin,3669491,1 Jan 2020,"Eurostat urb_cpop1, DE001C (Amt fuer Statistik Berlin-Brandenburg)",3588751,-2.2,3493640,3531318,0.884,0.193,991,647,755
+lisbon,545796,Census 2021,"INE Portugal, indicator 0011609, 1106",572580,4.9,552244,572580,0.983,0.052,369,286,234

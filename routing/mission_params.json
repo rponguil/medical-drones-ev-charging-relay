@@ -1,0 +1,39 @@
+{
+  "stop_overhead_s": {
+    "base": 120,
+    "sweep": [
+      60,
+      120,
+      180,
+      300
+    ],
+    "derivation": "Vertical legs at a stop: descent and ascent at 2 m/s from a 60 m cruise altitude, 30 s each (Leung et al. 2022, Resuscitation 174:24-30, the rates and altitude used for drone AED response), plus 60 s to position and connect. Sweep up to 5 min; 3 min is the battery-swap time used by Cokyasar (2021, Procedia Comput. Sci. 184:10-16, citing an operator).",
+    "status": "connection time of 60 s not yet sourced"
+  },
+  "pickup_s": {
+    "base": 120,
+    "sweep": [
+      60,
+      120,
+      180,
+      300
+    ],
+    "derivation": "Same vertical legs (60 s, Leung et al. 2022) plus 60 s to load the payload. Upper end of the sweep: 5 min service time per pickup or delivery point in Chen et al. (2025, IEEE T-ITS, UAV and courier medical delivery).",
+    "status": "loading time of 60 s not yet sourced"
+  },
+  "reserve_soc": {
+    "base": 0.2,
+    "sweep": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "derivation": "There is no fixed regulatory or manufacturer figure. The M300 manual computes its low-battery thresholds from altitude and distance to home (v4.0, pp. 22-23). In its FAA petition, Zipline asks for relief from the time-based fuel reserve (14 CFR 91.151(a), 135.209(a)) and instead prescribes 'a minimum battery charge ... for each route that includes spare capacity reserved to handle adverse simulated wind conditions and the maximum number of failed recovery and delivery passes' (Zipline petition, docket FAA-2020-0529-0001, 8 May 2020, pp. 15 and 19); the grant (Exemption No. 19110A, 18 Sep 2023) states no figure either. The reserve is therefore an operator choice: 20 % is a declared central value and the result is reported over 10-30 %.",
+    "status": "declared assumption; sources document that no fixed value exists"
+  },
+  "vertical_speeds_m300": {
+    "max_ascent_mps": 6,
+    "max_descent_mps": 5,
+    "source": "DJI Matrice 300 RTK User Manual v4.0 (2023), specifications, p. 103; upper bounds, not used as operating speeds"
+  }
+}

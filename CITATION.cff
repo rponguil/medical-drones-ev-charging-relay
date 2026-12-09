@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the associated article."
+title: "Code, data and results for: Can Public Electric-Vehicle Charging Networks Relay Time-Critical Medical Drones? Exact Minimum-Time Routing in Five European Cities"
+authors:
+  - given-names: Ronald
+    family-names: Ponguillo-Intriago
+    affiliation: "Facultad de Ciencias Matemáticas y Físicas, Universidad de Guayaquil"
+    orcid: "https://orcid.org/0000-0002-7554-8367"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/rponguil/medical-drones-ev-charging-relay"
+abstract: >-
+  Exact minimum-time routing of medical drones over the public EV charging networks of
+  Ghent, Amsterdam, Barcelona, Berlin and Lisbon, with partial charging, measured energy
+  use and winter temperatures, under a frozen protocol (725,000 solves), with the
+  added analyses on the position of the drone.
+keywords:
+  - medical drones
+  - electric vehicle charging network
+  - minimum-time routing
+  - label-setting algorithm
+  - emergency medical services
+preferred-citation:
+  type: article
+  title: "Can Public Electric-Vehicle Charging Networks Relay Time-Critical Medical Drones? Exact Minimum-Time Routing in Five European Cities"
+  authors:
+    - given-names: Ronald
+      family-names: Ponguillo-Intriago
+      orcid: "https://orcid.org/0000-0002-7554-8367"
+  journal: "IEEE Transactions on Intelligent Transportation Systems"
+  year: 2026
+  notes: "Submitted."

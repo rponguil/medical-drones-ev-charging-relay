@@ -1,0 +1,6 @@
+city,records,expected,duplicates,status_infeasible,status_ok
+ghent,43000,43000,0,15730,27270
+amsterdam,43000,43000,0,17370,25630
+barcelona,43000,43000,0,13331,29669
+berlin,43000,43000,0,18600,24400
+lisbon,43000,43000,0,12870,30130

@@ -1,0 +1,33 @@
+# Open Charge Map snapshot: not redistributed (scripts/fetch_ocm_snapshot.py)
+data/thirdparty/
+
+# Shared library built on first use by routing/labels_fast.py
+routing/_build/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# The manuscript is not part of this repository
+manuscript/
+PAPER*.md
+DRAFT*.md
+VENUE*.md
+*.aux
+*.bbl
+*.blg
+*.log
+!results/positioning.log
+*.out
+*.synctex.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+charging/charge_curve

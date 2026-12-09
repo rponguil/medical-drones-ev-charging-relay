@@ -1,0 +1,17 @@
+{
+  "dataset": "Rodrigues et al., Data Collected with Package Delivery Quadcopter Drone, figshare, doi:10.1184/R1/12683453.v1, CC BY 4.0; paper: Sci. Data 8, 155 (2021), doi:10.1038/s41597-021-00930-x",
+  "files_sha256": {
+    "flights.csv": "117843be1846d4db353c8961b9f947ee7e6a30fdf3d78c8f8de92b477869f037",
+    "parameters.csv": "568dffaed11a4d335ef4f8a932b342c836907af2f4aa54da9b4a0e2ffef2108a"
+  },
+  "download": {
+    "flights.csv": "https://ndownloader.figshare.com/files/26385151",
+    "parameters.csv": "https://ndownloader.figshare.com/files/26385034"
+  },
+  "reliable_speeds_mps": [
+    4,
+    6
+  ],
+  "note": "At 8-12 m/s the triangular route leaves only 3-6 s of steady cruise per flight; those medians are reported but not used.",
+  "battery": "Paper: TB48D batteries used (p. 6, 'Care is taken in the usage of LiPo DJI TB48D batteries'); the airframe section quotes the standard 4500 mAh battery and a 600 g battery mass. Capacity and energy of the battery actually flown to be confirmed from the DJI Matrice 100 documentation."
+}

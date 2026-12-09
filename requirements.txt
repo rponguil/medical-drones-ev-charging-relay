@@ -1,0 +1,12 @@
+# Versions with which every number of the article was produced and checked
+# (Python 3.12.3, Linux x86_64, g++ 13.3.0; see results/run_info.json).
+numpy==2.4.4
+scipy==1.17.1
+pandas==3.0.2
+geopandas==1.2.1
+shapely==2.2.0
+pyogrio==0.13.0
+pyproj==3.8.0
+rasterio==1.5.2
+affine==3.0.1
+matplotlib==3.10.9

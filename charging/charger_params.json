@@ -1,0 +1,9 @@
+{
+  "I_cc_pack_A": 17.8,
+  "I_cc_source": "DJI Matrice 300 RTK User Manual v4.0 (2023.05), p. 32: BS60 output 52.8 V, 8.9 A x 2 at 220-240 V; the two TB60 packs of the aircraft charge in parallel, 2 x 8.9 A. Consistent with the TB60 maximum charging power of 470 W (p. 105) at 52.8 V.",
+  "manual_url": "https://dl.djicdn.com/downloads/matrice-300/20230518UM/M300_RTK_User_Manual_EN_v4.0.pdf (accessed 5 December 2026)",
+  "V_lim_pack_V": 50.4,
+  "V_lim_note": "4.2 V per cell, the maximum charge voltage of the modelled cell (Sony-Murata VTC-6). The TB60 charges to 52.8 V (4.4 V per cell); the modelled cell cannot represent that chemistry.",
+  "I_term": "C/20 of the 12S4P pack",
+  "dji_reference_times_220_240V_min": {"20_to_90_pct": 30, "full": 60, "source": "same manual, p. 30 and p. 32"}
+}

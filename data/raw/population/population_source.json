@@ -1,0 +1,89 @@
+{
+  "source": "GHS-POP R2023A - GHS population grid multitemporal (1975-2030), epoch 2020, 3 arcsec, EPSG:4326. Schiavina M., Freire S., MacManus K. (2023), European Commission, Joint Research Centre (JRC), doi:10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE (metadata checked on DataCite, 2026-12-05). CC BY 4.0.",
+  "tiles_sha256": {
+    "R4_C19": "573204bb75285e6fdab0f750b074755f8a0a9210b5580f0c418c202a88154dab",
+    "R4_C20": "c6b6dab3b02da9a641531278a3c2db15e5f95d3a93684051758cb98ab2e1134b",
+    "R5_C19": "5a1e39b20067ae84da3bcb5c1ff12b7059764529e07b068633f5942ebf80403d",
+    "R6_C18": "8beb3ccc346d80cb670530822896d778ab023bca7fc08196102401d7ba21568f"
+  },
+  "crops": {
+    "ghent": {
+      "file": "ghent_ghs_pop_2020_3ss.tif",
+      "tile": "R4_C19",
+      "bounds_lonlat": [
+        3.5373329275211085,
+        50.94111279195113,
+        3.8974670724788916,
+        51.16748720804887
+      ],
+      "shape": [
+        272,
+        432
+      ],
+      "population_in_crop": 478380
+    },
+    "amsterdam": {
+      "file": "amsterdam_ghs_pop_2020_3ss.tif",
+      "tile": "R4_C19",
+      "bounds_lonlat": [
+        4.672384294254728,
+        52.22611598993892,
+        5.135815705745271,
+        52.50908401006109
+      ],
+      "shape": [
+        340,
+        556
+      ],
+      "population_in_crop": 1496383
+    },
+    "berlin": {
+      "file": "berlin_ghs_pop_2020_3ss.tif",
+      "tile": "R4_C20",
+      "bounds_lonlat": [
+        13.094975078502376,
+        52.33135465325189,
+        13.715024921497623,
+        52.70864534674811
+      ],
+      "shape": [
+        453,
+        744
+      ],
+      "population_in_crop": 4027312
+    },
+    "barcelona": {
+      "file": "barcelona_ghs_pop_2020_3ss.tif",
+      "tile": "R5_C19",
+      "bounds_lonlat": [
+        2.0225406511064197,
+        41.27191279195113,
+        2.3242593488935803,
+        41.49828720804887
+      ],
+      "shape": [
+        272,
+        362
+      ],
+      "population_in_crop": 3309267
+    },
+    "lisbon": {
+      "file": "lisbon_ghs_pop_2020_3ss.tif",
+      "tile": "R6_C18",
+      "bounds_lonlat": [
+        -9.284566062622382,
+        38.60371279195113,
+        -8.994433937377618,
+        38.83008720804887
+      ],
+      "shape": [
+        272,
+        348
+      ],
+      "population_in_crop": 1751280
+    }
+  },
+  "sanity_check": "Compared with the official municipal populations and with the Eurostat Census 2021 grid by scripts/check_population_sources.py (results/population_source_check.csv).",
+  "role": "Sensitivity analysis only (protocol Section 5.4). The base destination model uses the Eurostat Census 2021 grid (census_grid_source below).",
+  "census_grid_source": "Eurostat, GISCO, Census 2021 population grid, version 3, 1 km, EPSG:3035 (https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V3.zip). (c) European Union; re-use authorised provided the source is acknowledged. Extracts geostat2021_v3_<city>.csv are rebuilt and checked by scripts/fetch_geostat_extracts.py; modifications: only the 1 km cells of a rectangle around each city and the columns GRD_ID, T, LAND_SURFACE, POPULATED, CNTR_ID are kept."
+}

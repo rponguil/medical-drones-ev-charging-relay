@@ -1,0 +1,13 @@
+{
+  "pack": "TB47D, 6S1P of the rescaled DRON-ECM cell",
+  "charger_W": 100.0,
+  "capacity_Ah": 4.5,
+  "pack_Wh_nominal": 99.9,
+  "I_cc_A": 3.968,
+  "V_lim_V": 25.200000000000003,
+  "I_term_A": 0.225,
+  "t_20_90_min": 47.7,
+  "t_full_from_10pct_min": 70.3,
+  "t_full_from_0pct_min": 77.1,
+  "validated_against_dji": false
+}

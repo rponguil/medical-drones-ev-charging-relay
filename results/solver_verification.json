@@ -1,0 +1,33 @@
+{
+ "python_vs_brute_2pct": {
+  "instances": 100,
+  "grid_step": 0.02,
+  "seed": 20261207,
+  "agree": 100,
+  "feasible": 45,
+  "with_stops": 41,
+  "max_abs_diff_s": 3.1145091270445846e-06,
+  "elapsed_s": 25011.1
+ },
+ "cpp_vs_python": {
+  "instances": 100,
+  "seed": 20261206,
+  "same_time": 100,
+  "same_route": 100,
+  "feasible": 53,
+  "brute_checked": 63,
+  "brute_agree": 63,
+  "max_abs_diff_s": 0.0,
+  "elapsed_s": 145.1
+ },
+ "python_vs_brute_1pct": {
+  "instances": 30,
+  "grid_step": 0.01,
+  "seed": 20261208,
+  "agree": 30,
+  "feasible": 14,
+  "with_stops": 12,
+  "max_abs_diff_s": 1.2769312434102176e-06,
+  "elapsed_s": 36071.8
+ }
+}

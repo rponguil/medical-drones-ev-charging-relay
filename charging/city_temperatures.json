@@ -1,0 +1,69 @@
+{
+  "note": "Winter (January) air temperatures per city and the battery factors interpolated linearly from temperature_factors.json. Air temperature is a proxy for battery temperature: in flight the pack warms, and DJI chargers warm the battery before charging below 5 C (M300) or refuse to charge below 0 C (M100); the warming time is not published.",
+  "cities": {
+    "ghent": {
+      "station": "Uccle (Brussels), KMI/IRM; no published normal for Ghent (55 km)",
+      "period": "1991-2020",
+      "jan_mean_C": 3.7,
+      "jan_mean_min_C": 1.4,
+      "source": "KMI klimatologisch maandoverzicht januari 2025, table of 1991-2020 normals (Ukkel)",
+      "battery_factors_at_jan_mean_min": {
+        "capacity": 0.9,
+        "R0": 1.789,
+        "R1": 1.899
+      }
+    },
+    "amsterdam": {
+      "station": "Schiphol (KNMI 240)",
+      "period": "1991-2020",
+      "jan_mean_C": 3.84,
+      "jan_mean_min_C": 1.17,
+      "lowest_daily_min_C": -13.8,
+      "source": "computed from KNMI daily data etmgeg_240 (TG, TN); January mean agrees with the KNMI decadal normal (about 4.0 C)",
+      "battery_factors_at_jan_mean_min": {
+        "capacity": 0.899,
+        "R0": 1.8,
+        "R1": 1.916
+      }
+    },
+    "barcelona": {
+      "station": "Barcelona Aeropuerto (AEMET 0076; GHCN-Daily SP000008181, series from ECA&D)",
+      "period": "1991-2020",
+      "jan_mean_C": 9.71,
+      "jan_mean_min_C": 5.46,
+      "lowest_daily_min_C": -3.3,
+      "source": "computed from NOAA GHCN-Daily v3.35 (accessed 2026-12-05), station SP000008181, daily TMAX and TMIN of January 1991-2020 (928 of 930 days; values with a quality flag excluded); mean = (TMAX + TMIN)/2 as in the AEMET normals. AEMET publishes only the 1981-2010 normal for this station (9.2 C mean, 4.7 C mean minimum); the same computation over 1981-2010 gives 9.17 C and 4.80 C.",
+      "battery_factors_at_jan_mean_min": {
+        "capacity": 0.922,
+        "R0": 1.582,
+        "R1": 1.607
+      }
+    },
+    "berlin": {
+      "station": "Berlin-Tempelhof (DWD 433)",
+      "period": "1991-2020",
+      "jan_mean_C": 1.19,
+      "jan_mean_min_C": -1.38,
+      "lowest_daily_min_C": -18.9,
+      "source": "computed from DWD monthly data (MO_TT, MO_TN, MX_TN); January mean agrees with the DWD 1991-2020 normal (1.2 C)",
+      "battery_factors_at_jan_mean_min": {
+        "capacity": 0.886,
+        "R0": 1.95,
+        "R1": 3.002
+      }
+    },
+    "lisbon": {
+      "station": "Lisboa/Gago Coutinho (IPMA)",
+      "period": "1991-2020",
+      "jan_mean_C": 11.1,
+      "jan_mean_min_C": 7.8,
+      "lowest_daily_min_C": -0.3,
+      "source": "IPMA normal climatologica 1991-2020, Lisboa/Gago Coutinho",
+      "battery_factors_at_jan_mean_min": {
+        "capacity": 0.934,
+        "R0": 1.462,
+        "R1": 1.438
+      }
+    }
+  }
+}

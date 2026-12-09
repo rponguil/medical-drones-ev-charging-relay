@@ -1,0 +1,60 @@
+{
+  "source": "gz_ecm_battery_plugin v1.4.0 (doi:10.5281/zenodo.24841796), validation_data/validate_across_temperature.py: ESC parameters re-fitted at each temperature on the Panasonic NCR18650PF HPPC data of Kollmeyer (Mendeley Data, doi:10.17632/wykht8y7tg.1). Values printed by the script, run on 2026-12-05 in the pinned environment.",
+  "assumption": "The relative change with temperature measured on the NCR18650PF is applied to the M300 pack (VTC-6 cell parameters of DRON-ECM; TB60 is LiPo). This is a transfer between chemistries, to be declared and swept, not a measurement of the TB60.",
+  "reference_temperature_C": 25,
+  "fitted": {
+    "25": {
+      "capacity_Ah": 2.773,
+      "R0_mOhm": 25.4,
+      "R1_mOhm": 6.5
+    },
+    "10": {
+      "capacity_Ah": 2.622,
+      "R0_mOhm": 34.4,
+      "R1_mOhm": 8.3
+    },
+    "0": {
+      "capacity_Ah": 2.476,
+      "R0_mOhm": 47.2,
+      "R1_mOhm": 13.0
+    },
+    "-10": {
+      "capacity_Ah": 2.33,
+      "R0_mOhm": 63.7,
+      "R1_mOhm": 60.2
+    },
+    "-20": {
+      "capacity_Ah": 2.182,
+      "R0_mOhm": 87.9,
+      "R1_mOhm": 101.3
+    }
+  },
+  "dji_constraints": "DJI M300 RTK User Manual v4.0: TB60 charging temperature 5 to 40 C (p. 105); between -20 and 5 C the BS60 warms the battery before charging, at 52.8 V, 2 A (pp. 30-32). The warming time is not published.",
+  "factors": {
+    "25": {
+      "capacity": 1.0,
+      "R0": 1.0,
+      "R1": 1.0
+    },
+    "10": {
+      "capacity": 0.946,
+      "R0": 1.35,
+      "R1": 1.28
+    },
+    "0": {
+      "capacity": 0.893,
+      "R0": 1.86,
+      "R1": 2.0
+    },
+    "-10": {
+      "capacity": 0.84,
+      "R0": 2.51,
+      "R1": 9.26
+    },
+    "-20": {
+      "capacity": 0.787,
+      "R0": 3.46,
+      "R1": 15.58
+    }
+  }
+}
