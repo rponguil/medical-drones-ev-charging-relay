@@ -1,5 +1,5 @@
 city,records,duplicates,missing_jobs,unexpected_jobs,ok,infeasible
-ghent,145000,0,0,0,132910,12090
+ghent,145000,0,0,0,132908,12092
 amsterdam,145000,0,0,0,129763,15237
 barcelona,145000,0,0,0,134903,10097
 berlin,145000,0,0,0,128660,16340

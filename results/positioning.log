@@ -1,133 +1,121 @@
-ghent: 0 done, 42000 to run with 10 workers
-  2000/42000, 1.8 min, about 36 min left
-  4000/42000, 3.0 min, about 29 min left
-  6000/42000, 6.3 min, about 38 min left
-  8000/42000, 10.8 min, about 46 min left
-  10000/42000, 13.6 min, about 44 min left
-  12000/42000, 16.2 min, about 41 min left
-  14000/42000, 18.8 min, about 38 min left
-  16000/42000, 19.7 min, about 32 min left
-  18000/42000, 22.0 min, about 29 min left
-  20000/42000, 24.6 min, about 27 min left
-  22000/42000, 28.2 min, about 26 min left
-  24000/42000, 30.3 min, about 23 min left
-  26000/42000, 32.3 min, about 20 min left
-  28000/42000, 36.0 min, about 18 min left
-  30000/42000, 38.5 min, about 15 min left
-  32000/42000, 39.8 min, about 12 min left
-  34000/42000, 42.9 min, about 10 min left
-  36000/42000, 45.2 min, about 8 min left
-  38000/42000, 47.8 min, about 5 min left
-  40000/42000, 51.6 min, about 3 min left
-  42000/42000, 53.6 min, about 0 min left
+ghent: 0 done, 43000 to run with 10 workers
+  2000/43000, 1.6 min, about 33 min left
+  4000/43000, 2.7 min, about 26 min left
+  6000/43000, 4.7 min, about 29 min left
+  8000/43000, 7.0 min, about 30 min left
+  10000/43000, 9.3 min, about 31 min left
+  12000/43000, 10.9 min, about 28 min left
+  14000/43000, 12.4 min, about 26 min left
+  16000/43000, 13.2 min, about 22 min left
+  18000/43000, 14.6 min, about 20 min left
+  20000/43000, 16.2 min, about 19 min left
+  22000/43000, 18.2 min, about 17 min left
+  24000/43000, 20.8 min, about 16 min left
+  26000/43000, 22.0 min, about 14 min left
+  28000/43000, 24.3 min, about 13 min left
+  30000/43000, 26.5 min, about 11 min left
+  32000/43000, 27.8 min, about 10 min left
+  34000/43000, 28.6 min, about 8 min left
+  36000/43000, 30.5 min, about 6 min left
+  38000/43000, 32.2 min, about 4 min left
+  40000/43000, 34.6 min, about 3 min left
+  42000/43000, 36.0 min, about 1 min left
+  43000/43000, 36.3 min, about 0 min left
 ghent: POSITIONING_DONE
-amsterdam: 0 done, 42000 to run with 10 workers
-  2000/42000, 5.7 min, about 114 min left
-  4000/42000, 17.1 min, about 162 min left
-  6000/42000, 21.0 min, about 126 min left
-  8000/42000, 31.8 min, about 135 min left
-  10000/42000, 38.3 min, about 123 min left
-  12000/42000, 43.9 min, about 110 min left
-  14000/42000, 53.2 min, about 106 min left
-  16000/42000, 64.0 min, about 104 min left
-  18000/42000, 73.6 min, about 98 min left
-  20000/42000, 78.9 min, about 87 min left
-  22000/42000, 87.0 min, about 79 min left
-  24000/42000, 98.4 min, about 74 min left
-  26000/42000, 107.2 min, about 66 min left
-  28000/42000, 112.9 min, about 56 min left
-  30000/42000, 121.9 min, about 49 min left
-  32000/42000, 131.9 min, about 41 min left
-  34000/42000, 140.6 min, about 33 min left
-  36000/42000, 148.9 min, about 25 min left
-  38000/42000, 157.4 min, about 17 min left
-  40000/42000, 161.8 min, about 8 min left
-  42000/42000, 170.9 min, about 0 min left
+amsterdam: 0 done, 43000 to run with 10 workers
+  2000/43000, 3.3 min, about 68 min left
+  4000/43000, 10.3 min, about 100 min left
+  6000/43000, 13.1 min, about 80 min left
+  8000/43000, 19.1 min, about 84 min left
+  10000/43000, 23.4 min, about 77 min left
+  12000/43000, 25.6 min, about 66 min left
+  14000/43000, 32.1 min, about 66 min left
+  16000/43000, 37.4 min, about 63 min left
+  18000/43000, 44.7 min, about 62 min left
+  20000/43000, 47.4 min, about 55 min left
+  22000/43000, 52.5 min, about 50 min left
+  24000/43000, 57.1 min, about 45 min left
+  26000/43000, 63.3 min, about 41 min left
+  28000/43000, 68.0 min, about 36 min left
+  30000/43000, 70.9 min, about 31 min left
+  32000/43000, 77.8 min, about 27 min left
+  34000/43000, 84.8 min, about 22 min left
+  36000/43000, 90.0 min, about 17 min left
+  38000/43000, 93.9 min, about 12 min left
+  40000/43000, 98.4 min, about 7 min left
+  42000/43000, 103.4 min, about 2 min left
+  43000/43000, 105.7 min, about 0 min left
 amsterdam: POSITIONING_DONE
-barcelona: 0 done, 42000 to run with 10 workers
-  2000/42000, 0.3 min, about 5 min left
-  4000/42000, 0.5 min, about 5 min left
-  6000/42000, 1.0 min, about 6 min left
-  8000/42000, 2.0 min, about 8 min left
-  10000/42000, 2.4 min, about 8 min left
-  12000/42000, 2.7 min, about 7 min left
-  14000/42000, 2.9 min, about 6 min left
-  16000/42000, 3.3 min, about 5 min left
-  18000/42000, 3.6 min, about 5 min left
-  20000/42000, 3.9 min, about 4 min left
-  22000/42000, 4.1 min, about 4 min left
-  24000/42000, 4.3 min, about 3 min left
-  26000/42000, 5.3 min, about 3 min left
-  28000/42000, 5.9 min, about 3 min left
-  30000/42000, 6.1 min, about 2 min left
-  32000/42000, 6.4 min, about 2 min left
-  34000/42000, 6.5 min, about 2 min left
-  36000/42000, 6.6 min, about 1 min left
-  38000/42000, 6.8 min, about 1 min left
-  40000/42000, 7.2 min, about 0 min left
-  42000/42000, 7.5 min, about 0 min left
+barcelona: 0 done, 43000 to run with 10 workers
+  2000/43000, 0.2 min, about 4 min left
+  4000/43000, 0.5 min, about 4 min left
+  6000/43000, 0.8 min, about 5 min left
+  8000/43000, 1.1 min, about 5 min left
+  10000/43000, 1.2 min, about 4 min left
+  12000/43000, 1.4 min, about 4 min left
+  14000/43000, 1.7 min, about 4 min left
+  16000/43000, 2.0 min, about 3 min left
+  18000/43000, 2.3 min, about 3 min left
+  20000/43000, 2.4 min, about 3 min left
+  22000/43000, 2.8 min, about 3 min left
+  24000/43000, 2.9 min, about 2 min left
+  26000/43000, 3.0 min, about 2 min left
+  28000/43000, 3.5 min, about 2 min left
+  30000/43000, 3.6 min, about 2 min left
+  32000/43000, 3.8 min, about 1 min left
+  34000/43000, 4.0 min, about 1 min left
+  36000/43000, 4.1 min, about 1 min left
+  38000/43000, 4.2 min, about 1 min left
+  40000/43000, 4.4 min, about 0 min left
+  42000/43000, 4.8 min, about 0 min left
+  43000/43000, 5.0 min, about 0 min left
 barcelona: POSITIONING_DONE
-berlin: 0 done, 42000 to run with 10 workers
-  2000/42000, 24.6 min, about 492 min left
-  4000/42000, 54.2 min, about 514 min left
-  6000/42000, 72.9 min, about 437 min left
-  8000/42000, 94.4 min, about 401 min left
-  10000/42000, 124.2 min, about 397 min left
-  12000/42000, 146.9 min, about 367 min left
-  14000/42000, 164.8 min, about 330 min left
-  16000/42000, 187.8 min, about 305 min left
-  18000/42000, 229.4 min, about 306 min left
-  20000/42000, 258.3 min, about 284 min left
-  22000/42000, 284.5 min, about 259 min left
-  24000/42000, 301.9 min, about 226 min left
-  26000/42000, 317.3 min, about 195 min left
-  28000/42000, 334.6 min, about 167 min left
-  30000/42000, 355.9 min, about 142 min left
-  32000/42000, 375.6 min, about 117 min left
-  34000/42000, 390.3 min, about 92 min left
-  36000/42000, 405.0 min, about 68 min left
-  38000/42000, 426.6 min, about 45 min left
-  40000/42000, 450.2 min, about 23 min left
-  42000/42000, 501.6 min, about 0 min left
+berlin: 0 done, 43000 to run with 10 workers
+  2000/43000, 17.2 min, about 352 min left
+  4000/43000, 44.3 min, about 432 min left
+  6000/43000, 62.6 min, about 386 min left
+  8000/43000, 85.3 min, about 373 min left
+  10000/43000, 113.3 min, about 374 min left
+  12000/43000, 136.3 min, about 352 min left
+  14000/43000, 150.2 min, about 311 min left
+  16000/43000, 175.9 min, about 297 min left
+  18000/43000, 200.8 min, about 279 min left
+  20000/43000, 244.8 min, about 282 min left
+  22000/43000, 259.8 min, about 248 min left
+  24000/43000, 285.5 min, about 226 min left
+  26000/43000, 299.8 min, about 196 min left
+  28000/43000, 319.0 min, about 171 min left
+  30000/43000, 337.6 min, about 146 min left
+  32000/43000, 357.1 min, about 123 min left
+  34000/43000, 373.0 min, about 99 min left
+  36000/43000, 387.0 min, about 75 min left
+  38000/43000, 399.2 min, about 53 min left
+  40000/43000, 426.0 min, about 32 min left
+  42000/43000, 454.5 min, about 11 min left
+  43000/43000, 485.2 min, about 0 min left
 berlin: POSITIONING_DONE
-lisbon: 0 done, 42000 to run with 10 workers
-  2000/42000, 0.9 min, about 17 min left
-  4000/42000, 1.7 min, about 16 min left
-  6000/42000, 1.9 min, about 12 min left
-  8000/42000, 2.3 min, about 10 min left
-  10000/42000, 2.8 min, about 9 min left
-  12000/42000, 2.9 min, about 7 min left
-  14000/42000, 3.9 min, about 8 min left
-  16000/42000, 4.4 min, about 7 min left
-  18000/42000, 5.0 min, about 7 min left
-  20000/42000, 5.7 min, about 6 min left
-  22000/42000, 6.8 min, about 6 min left
-  24000/42000, 8.1 min, about 6 min left
-  26000/42000, 8.6 min, about 5 min left
-  28000/42000, 8.7 min, about 4 min left
-  30000/42000, 9.5 min, about 4 min left
-  32000/42000, 10.3 min, about 3 min left
-  34000/42000, 11.0 min, about 3 min left
-  36000/42000, 11.1 min, about 2 min left
-  38000/42000, 11.4 min, about 1 min left
-  40000/42000, 12.2 min, about 1 min left
-  42000/42000, 14.4 min, about 0 min left
+lisbon: 0 done, 43000 to run with 10 workers
+  2000/43000, 0.9 min, about 17 min left
+  4000/43000, 1.7 min, about 17 min left
+  6000/43000, 1.9 min, about 12 min left
+  8000/43000, 2.3 min, about 10 min left
+  10000/43000, 2.8 min, about 9 min left
+  12000/43000, 2.9 min, about 8 min left
+  14000/43000, 3.7 min, about 8 min left
+  16000/43000, 4.4 min, about 7 min left
+  18000/43000, 4.9 min, about 7 min left
+  20000/43000, 5.7 min, about 7 min left
+  22000/43000, 6.8 min, about 6 min left
+  24000/43000, 8.1 min, about 6 min left
+  26000/43000, 8.5 min, about 6 min left
+  28000/43000, 8.7 min, about 5 min left
+  30000/43000, 9.1 min, about 4 min left
+  32000/43000, 9.7 min, about 3 min left
+  34000/43000, 10.6 min, about 3 min left
+  36000/43000, 11.1 min, about 2 min left
+  38000/43000, 11.3 min, about 1 min left
+  40000/43000, 12.1 min, about 1 min left
+  42000/43000, 13.1 min, about 0 min left
+  43000/43000, 14.4 min, about 0 min left
 lisbon: POSITIONING_DONE
-ALL_POSITIONING_DONE Wed Dec  9 04:43:53 AM -05 2026
-=== analysis (e), emergency hospitals only (protocol Section 11, 9 December 2026): Wed Dec  9 07:29:21 AM -05 2026
-ghent: 42000 done, 1000 to run with 10 workers
-  1000/1000, 0.0 min, about 0 min left
-ghent: POSITIONING_DONE
-amsterdam: 42000 done, 1000 to run with 10 workers
-  1000/1000, 0.2 min, about 0 min left
-amsterdam: POSITIONING_DONE
-barcelona: 42000 done, 1000 to run with 10 workers
-  1000/1000, 0.0 min, about 0 min left
-barcelona: POSITIONING_DONE
-berlin: 42000 done, 1000 to run with 10 workers
-  1000/1000, 0.4 min, about 0 min left
-berlin: POSITIONING_DONE
-lisbon: 42000 done, 1000 to run with 10 workers
-  1000/1000, 0.1 min, about 0 min left
-lisbon: POSITIONING_DONE
-ALL_POSITIONING_DONE Wed Dec  9 07:30:08 AM -05 2026
+ALL_POSITIONING_DONE Thu Dec 10 11:41:14 PM -05 2026

@@ -8,7 +8,9 @@ A medical item held at hospitals is flown to population-weighted destinations in
 Amsterdam, Barcelona, Berlin and Lisbon. An exact label-setting search over (node, phase,
 state of charge) returns the minimum mission time, with partial charging at any public EV
 charging site. The experiment (725,000 solves) follows a protocol frozen on 5 December
-2026; later additions are declared, with date and reason, in Section 11 of the protocol.
+2026; later additions and changes are declared, with date and reason, in Section 11 of the
+protocol. The battery inputs were updated on 9 December 2026 to the final cell parameters of
+the companion battery study, and the whole experiment was re-run (Section 11).
 
 ## Layout
 
@@ -16,6 +18,7 @@ charging site. The experiment (725,000 solves) follows a protocol frozen on 5 De
 protocol/   experiment_protocol.md            protocol with its Section 11 (deviations and added analyses)
             experiment_protocol_frozen_2026-12-05.md   the protocol as frozen
             freeze.sha256                      SHA-256 of the protocol, code and inputs at freezing
+            frozen_2026-12-05/                 frozen versions of the inputs changed on 9 December 2026
 routing/    label-setting solver (labels.py; C++ core labels_core.cc via labels_fast.py),
             exhaustive enumeration (brute_force.py), tests, mission parameters
 charging/   CC-CV charge model of the packs (charge_curve.cc), charging functions per pack,
@@ -45,24 +48,31 @@ pip install -r requirements.txt
 The C++ core of the solver is compiled by `routing/labels_fast.py` on first use
 (into `routing/_build/`).
 
-The charging functions in `charging/` are part of the freeze and need not be rebuilt. To
-rebuild them, `charging/charge_curve.cc` needs the header `BatteryPack.hh` of
-gz_ecm_battery_plugin v1.4.0 (doi:10.5281/zenodo.24841796):
+The charging functions in `charging/` are stored and need not be rebuilt. To rebuild them,
+`charging/charge_curve.cc` needs the header `BatteryPack.hh` of gz_ecm_battery_plugin
+v1.4.0 (doi:10.5281/zenodo.24841796):
 
 ```bash
 g++ -O2 -std=c++17 -I <plugin>/include -o charging/charge_curve charging/charge_curve.cc
+cd charging
+python3 make_charge_table.py ./charge_curve
+python3 make_cold_charge_curves.py ./charge_curve
+for b in TB47D TB48D; do for w in 100 180; do
+  python3 make_m100_charge_table.py ./charge_curve --battery $b --charger-w $w
+done; done
+python3 calibrate_charge.py ./charge_curve
 ```
 
-Built this way, it reproduces the stored M300 charging function at 25 °C to the second.
+Built this way, the scripts reproduce every stored file of `charging/` byte for byte. With
+the cell parameters of `protocol/frozen_2026-12-05/charging/` they reproduce the frozen
+files, also byte for byte.
 
 ## Checking the frozen inputs
 
 ```bash
-# code, inputs and protocol as frozen (experiment_protocol.md has since gained Section 11,
-# so its frozen hash is checked against the frozen copy)
-grep -v '^#' protocol/freeze.sha256 | grep -v ' OCM_DIR/' \
-  | sed 's| protocol/experiment_protocol.md$| protocol/experiment_protocol_frozen_2026-12-05.md|' \
-  | sha256sum -c
+# code, inputs and protocol as frozen on 5 December 2026; files changed later (protocol
+# Section 11) are checked through their frozen copies
+python3 scripts/check_freeze.py                 # add --ocm-dir DIR to check the Open Charge Map snapshot
 # every file of this repository
 sha256sum -c CHECKSUMS.sha256
 ```
@@ -96,10 +106,10 @@ From scratch (hours; times measured with the workers given, on a 12-thread x86_6
 export OCM_DIR=data/thirdparty/ocm
 OCM_API_KEY=<key> python3 scripts/fetch_ocm_snapshot.py   # see "Open Charge Map" below
 for c in ghent amsterdam barcelona berlin lisbon; do
-  python3 f3/experiment.py $c 1000 100 100 --workers 6     # 11 min (Barcelona) to 593 min (Berlin)
+  python3 f3/experiment.py $c 1000 100 100 --workers 6     # 11 min (Barcelona) to 616 min (Berlin)
 done
-bash scripts/run_positioning.sh                            # 10 workers; 7.5 min (Barcelona) to 502 min (Berlin)
-python3 scripts/solver_verification.py                     # solver against exhaustive enumeration (more than 17 h)
+bash scripts/run_positioning.sh                            # 10 workers; 5 min (Barcelona) to 485 min (Berlin)
+python3 scripts/solver_verification.py                     # solver against exhaustive enumeration (about 3.3 h)
 ```
 
 Both runners append each finished solve to `results/*.jsonl` at once and skip solves

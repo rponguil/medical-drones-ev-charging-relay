@@ -289,6 +289,7 @@ def main():
     ocm = [float(s_[(c, "register", "osm+ocm")]["d_median_min"]) for c in CITIES]
     put("sensOcmMaxShort", f(-min(ocm), 1)); put("sensOcmMaxLong", f(max(max(ocm), 0.0), 1))
     put("sensOcmMaxLongS", f(60 * max(max(ocm), 0.0), 1))
+    assert max(ocm) <= 0, "text: adding Open Charge Map lengthens the median in none of the cities"
     # text: the GHS-POP destinations give no change whose interval excludes zero
     assert all(float(s_[(c, "population", "ghs")]["d_median_lo"]) <= 0 <= float(s_[(c, "population", "ghs")]["d_median_hi"]) for c in CITIES)
     put("sensGridMax", f(max(float(s_[(c, "grid", "0.01")]["d_median_min"]) for c in CITIES), 1))
@@ -315,7 +316,7 @@ def main():
     dji_m300_wh = 2 * 274.0
     put("MthreePackDji", f(dji_m300_wh, 0))
     put("MthreePackBelow", f(100 * (1 - configuration("M300", 1.0, 1.5)["pack_wh"] / dji_m300_wh), 1))
-    assert abs(configuration("M300", 1.0, 1.5)["pack_wh"] - 12 * 4 * 3.0 * 3.7) < 1e-9   # 12S4P, 3.0 Ah, 3.7 V
+    assert abs(configuration("M300", 1.0, 1.5)["pack_wh"] - 532.5) < 1e-9   # 11.87 Ah x 44.86 V, companion study
     # reference take-off mass of the M300 consumption scaling: airframe without batteries (3.6 kg)
     # plus two TB60 batteries (1.35 kg each), DJI M300 RTK User Manual v4.0, pp. 103 and 105
     assert abs(M300_MASS_KG - (3.6 + 2 * 1.35)) < 1e-9

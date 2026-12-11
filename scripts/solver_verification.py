@@ -76,10 +76,11 @@ def main():
               "cpp_vs_python": lambda: cpp_vs_python(100, 20261206),
               "python_vs_brute_1pct": lambda: python_vs_brute(30, 0.01, 20261208)}
     out = ROOT / "results" / "solver_verification.json"
-    res = json.load(open(out)) if out.exists() else {}
     for name in (sys.argv[1:] or list(blocks)):
         t0 = time.time()
-        res[name] = dict(blocks[name](), elapsed_s=round(time.time() - t0, 1))
+        r = dict(blocks[name](), elapsed_s=round(time.time() - t0, 1))
+        res = json.load(open(out)) if out.exists() else {}   # read again: blocks may run in parallel
+        res[name] = r
         json.dump(res, open(out, "w"), indent=1)
         print(name, json.dumps(res[name]), flush=True)
 

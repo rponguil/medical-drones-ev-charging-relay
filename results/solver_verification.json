@@ -7,7 +7,7 @@
   "feasible": 45,
   "with_stops": 41,
   "max_abs_diff_s": 3.1145091270445846e-06,
-  "elapsed_s": 25011.1
+  "elapsed_s": 4416.7
  },
  "cpp_vs_python": {
   "instances": 100,
@@ -18,7 +18,7 @@
   "brute_checked": 63,
   "brute_agree": 63,
   "max_abs_diff_s": 0.0,
-  "elapsed_s": 145.1
+  "elapsed_s": 143.0
  },
  "python_vs_brute_1pct": {
   "instances": 30,
@@ -28,6 +28,6 @@
   "feasible": 14,
   "with_stops": 12,
   "max_abs_diff_s": 1.2769312434102176e-06,
-  "elapsed_s": 36071.8
+  "elapsed_s": 7251.7
  }
 }

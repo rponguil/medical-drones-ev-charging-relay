@@ -4,18 +4,18 @@
   "rated": {
     "I_cc_pack_A": 17.8,
     "I_cc_C_rate": 1.426,
-    "t_20_90_min": 31.65,
-    "t_full_from_0pct_min": 55.8,
-    "t_full_from_10pct_min": 51.6,
-    "t_full_from_20pct_min": 47.4
+    "t_20_90_min": 30.17,
+    "t_full_from_0pct_min": 50.7,
+    "t_full_from_10pct_min": 46.5,
+    "t_full_from_20pct_min": 42.3
   },
   "fitted_sensitivity": {
-    "I_cc_pack_A": 19.117,
-    "I_cc_C_rate": 1.532,
-    "t_20_90_min": 30.02,
-    "t_full_from_0pct_min": 53.6,
-    "t_full_from_10pct_min": 49.7,
-    "t_full_from_20pct_min": 45.8
+    "I_cc_pack_A": 17.915,
+    "I_cc_C_rate": 1.436,
+    "t_20_90_min": 30.0,
+    "t_full_from_0pct_min": 50.5,
+    "t_full_from_10pct_min": 46.3,
+    "t_full_from_20pct_min": 42.1
   },
   "dji_20_90_min": 30.0,
   "dji_full_charge_min": 60.0

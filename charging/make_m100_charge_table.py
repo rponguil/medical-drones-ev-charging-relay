@@ -6,7 +6,7 @@ scale with 1/capacity, same chemistry) - an assumption, as for the cold factors.
 The constant-current phase is the charger's 100 W at the 25.2 V charge limit of
 the modelled cell. DJI publishes no M100 charging time, so this curve is not
 validated against the manufacturer; the M300 curve, built the same way, is
-within 7 % of DJI's times.
+compared with DJI's times in calibration.json.
 Options: --battery TB47D|TB48D (TB48D: 5700 mAh, 129.96 Wh, p. 61-63) and
 --charger-w 100|180 (180 W is the batteries' maximum charging power, p. 61-63;
 the standard charger gives 100 W).

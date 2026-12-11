@@ -1,0 +1,8 @@
+{
+  "source": "DRON-ECM data/processed/battery/esc_params.json (cell: Sony-Murata VTC-6, CMU eVTOL dataset)",
+  "capacity_Ah": 3.11987442658419,
+  "R0_Ohm": 0.010967737256676473,
+  "R1_Ohm": 0.035836260795263024,
+  "tau1_s": 1.0,
+  "tau1_note": "not resolvable in DRON-ECM (pegged at the 1 s search bound); 1 s used"
+}

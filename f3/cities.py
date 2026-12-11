@@ -181,7 +181,8 @@ def configuration(name, payload_kg=1.0, mass_exponent=1.5):
     """Drone configurations of protocol Section 4."""
     if name == "M300":
         loaded = M300_EMPTY_WH_PER_M * ((M300_MASS_KG + payload_kg) / M300_MASS_KG) ** mass_exponent
-        return dict(speed_mps=11.0, wh_per_m=M300_EMPTY_WH_PER_M, wh_per_m_loaded=loaded, pack_wh=532.8,
+        # pack energy of the companion battery study: 11.87 Ah x 44.86 V (protocol Section 11)
+        return dict(speed_mps=11.0, wh_per_m=M300_EMPTY_WH_PER_M, wh_per_m_loaded=loaded, pack_wh=532.5,
                     table="m300", charge_threshold_C=5.0)
     if name == "M100-S":
         return dict(speed_mps=6.0, wh_per_m=21.41 / 1000, wh_per_m_loaded=25.78 / 1000, pack_wh=99.9,
